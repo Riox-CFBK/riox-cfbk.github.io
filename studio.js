@@ -50,7 +50,7 @@
     if (e.key === 'Escape' && $('#nav').classList.contains('open')) { menu(false); $('#menu').focus(); }
   });
   // Always keep the fixed download link usable, even when GitHub limits API requests.
-  fetch('https://api.github.com/repos/Riox-CFBK/PhantomTune-Releases/releases/latest',
+  fetch('https://api.github.com/repos/Riox-CFBK/PhantomTune-Releases/releases/latest?window=' + Math.floor(Date.now() / 600000),
     {credentials:'omit',referrerPolicy:'no-referrer'})
     .then(res => res.ok ? res.json() : null).then(release => {
       if (!release || !/^v\d+\.\d+\.\d+$/.test(release.tag_name)) return;
