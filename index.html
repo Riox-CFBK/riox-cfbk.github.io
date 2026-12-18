@@ -1,17 +1,80 @@
 <!doctype html>
-<html lang="en"><head>
+<html lang="en" dir="ltr">
+<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#101929">
-<title>Music for Windows · PhantomTune</title>
-<link rel="stylesheet" href="/style.css">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050505">
+<title>PhantomTune Studio — Music player for Windows</title>
+<meta name="description" content="Download PhantomTune Studio for Windows x64. Play local music, search across music services, build playlists and shape your sound. No account required.">
+<meta property="og:title" content="PhantomTune Studio • Windows">
+<meta property="og:description" content="Your music. Your studio. Download the free Windows music player.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://riox-cfbk.github.io/">
+<meta property="og:image" content="https://riox-cfbk.github.io/assets/headphones.png">
+<link rel="canonical" href="https://riox-cfbk.github.io/">
+<link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/studio.css">
+<script defer src="/studio.js"></script>
 </head>
 <body>
-<header><a class="brand" href="/"><svg viewBox="0 0 42 42" width="40" height="40" aria-hidden="true"><rect width="42" height="42" rx="13" fill="#90dbff"/><path d="M9 17v8m6-14v20m6-24v28m6-22v16m6-12v8" stroke="#102039" stroke-width="3" stroke-linecap="round"/></svg>PhantomTune</a><nav><a href="/privacy/">Privacy</a><a href="https://github.com/Riox-CFBK/riox-cfbk.github.io/issues">Support ↗</a></nav></header>
-<main><section class="hero"><div><div class="eyebrow">PHANTOMTUNE STUDIO · WINDOWS</div><h1>Your music,<br>in one library.</h1>
-<p>Organize tracks on your PC, play local albums and build playlists. Search across your library and music services, then pick the recording you want.</p>
-<a class="cta" href="/privacy/">Read our privacy policy</a></div><div aria-hidden="true" class="record"></div></section>
-<section class="columns"><div><h2>Start on your device</h2><p>Play files from your own folders, edit their artwork and adjust the sound. An optional PhantomTune account syncs your likes, listening history and saved playlists across devices.</p></div>
-<div><h2>Connect your Google account</h2><p>Sign in with your name, profile picture and verified email. You can also grant read-only access to YouTube to browse your channel, playlists, liked videos and track details. The app cannot edit your YouTube playlists. Google verification for library access is pending. Some accounts may see an unverified-app notice or encounter access limits.</p></div></section>
-<h2>Manage your connection</h2><p>Open Account in PhantomTune to sign in. Choose Connect Google to add your YouTube library. Disconnect it from YouTube playlists at any time. See <a href="/privacy/">how we use your data</a> or <a href="https://github.com/Riox-CFBK/riox-cfbk.github.io/issues">contact the developer</a>. Support posts are public. Never share account details.</p></main>
-<footer><a href="/">PhantomTune Studio</a><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a></footer></body></html>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 2h9.2v9.2H2zm10.8 0H22v9.2h-9.2zM2 12.8h9.2V22H2zm10.8 0H22V22h-9.2z"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4"/><ellipse cx="12" cy="12" rx="4" ry="9.4"/><path d="M3 12h18"/></symbol>
+<symbol id="wave" viewBox="0 0 24 24"><path d="M2 10v4m4-9v14m4-17v20m4-15v10m4-13v16m4-11v6"/></symbol>
+<symbol id="library" viewBox="0 0 24 24"><path d="M4 4v16M9 4v16m5-15 6 14"/></symbol>
+<symbol id="sliders" viewBox="0 0 24 24"><circle cx="8" cy="7" r="2.5"/><circle cx="16" cy="17" r="2.5"/><path d="M2 7h3.5m5 0H22M2 17h11.5m5 0H22"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M14 4h6v6m0-6-7 7M4 14v6h6m-6 0 7-7"/></symbol>
+</svg>
+<header class="top"><div class="shell">
+<a href="/" class="brand" dir="ltr"><img src="/assets/mark.svg" width="36" height="36" alt="">PhantomTune</a>
+<nav id="nav"><a href="#preview" data-ar="الواجهة">Preview</a><a href="#features" data-ar="المزايا">Features</a><a href="#faq" data-ar="أسئلة شائعة">FAQ</a><a href="/privacy/" data-ar="الخصوصية">Privacy</a></nav>
+<div class="actions"><button id="language" type="button" aria-label="Switch language"><svg><use href="#globe"/></svg><span lang="ar">العربية</span></button>
+<a class="headload" href="https://github.com/Riox-CFBK/PhantomTune-Releases/releases/latest/download/PhantomTune-Setup.exe"><svg><use href="#down"/></svg><span data-ar="تحميل">Download</span></a>
+<button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div></header>
+<main>
+<section class="hero shell">
+<div class="hero-image"><img src="/assets/headphones.png" fetchpriority="high" alt="" width="1881" height="836"></div>
+<div class="copy">
+<a class="edition" href="https://github.com/Riox-CFBK/PhantomTune-Releases/releases/latest" dir="ltr"><i></i> PHANTOMTUNE STUDIO <span class="version">WINDOWS</span></a>
+<h1><span data-ar="موسيقاك.">Your music.</span><br><em data-ar="على طريقتك.">Your studio.</em></h1>
+<p data-ar="شغّل أغانيك، اكتشف موسيقى جديدة، واضبط الصوت على ذوقك. كل هذا في مشغّل واحد لويندوز.">Play your collection, discover new tracks and fine-tune your sound in one Windows music player.</p>
+<div class="cta-row"><a class="button primary" href="https://github.com/Riox-CFBK/PhantomTune-Releases/releases/latest/download/PhantomTune-Setup.exe"><svg><use href="#windows"/></svg><span data-ar="تحميل لويندوز">Download for Windows</span></a>
+<a class="button secondary" href="#preview"><svg viewBox="0 0 24 24"><path d="M7 4.8a.8.8 0 0 1 1.2-.69l12 7.2a.8.8 0 0 1 0 1.38l-12 7.2A.8.8 0 0 1 7 19.2z"/></svg><span data-ar="شاهد الواجهة">See the app</span></a></div>
+<div class="spec"><bdi>Windows x64</bdi><span data-ar="مجاني">Free</span><span data-ar="بدون تسجيل">No sign-up</span><bdi class="size" hidden></bdi></div>
+</div>
+</section>
+<section id="preview" class="screen">
+<div class="shell">
+<div class="section-head"><div><div class="eyebrow"><svg><use href="#wave"/></svg><span data-ar="داخل التطبيق">APP PREVIEW</span></div>
+<h2 data-ar="جولة في الواجهة">Inside PhantomTune</h2></div>
+<div class="switcher" role="group" aria-label="App screens">
+<button data-screen="home" aria-pressed="true" data-ar="الرئيسية">Home</button>
+<button data-screen="search" aria-pressed="false" data-ar="البحث">Search</button>
+<button data-screen="settings" aria-pressed="false" data-ar="الإعدادات">Settings</button>
+<button data-screen="login" aria-pressed="false" data-ar="الحساب">Account</button>
+</div></div>
+<a href="/assets/home.png" class="shot" id="shot" target="_blank" rel="noopener"><img src="/assets/home.png" id="screen-img" loading="lazy" width="1390" height="850" alt="PhantomTune Studio — Home"><span><svg><use href="#expand"/></svg></span></a>
+</div></section>
+<section id="features" class="shell features">
+<div class="eyebrow"><svg><use href="#wave"/></svg><span data-ar="المزايا">FEATURES</span></div>
+<h2 data-ar="من أول أغنية إلى آخر تعديل">From first play to final edit</h2>
+<div class="columns">
+<article><svg><use href="#library"/></svg><h3 data-ar="مكتبتك على جهازك">Local library</h3><p data-ar="أضف مجلداتك، رتّب أغانيك في قوائم، واستمع بدون إنترنت. تبقى ملفات الصوت على جهازك.">Add folders, build playlists and listen offline. Your local audio files stay on your PC.</p></article>
+<article><svg><use href="#wave"/></svg><h3 data-ar="بحث موحّد">One search</h3><p data-ar="ابحث في مكتبتك وفي YouTube وiTunes وDeezer. اختر أغنية من جهازك أو شغّل فيديو عبر مشغّل YouTube أو استمع لمعاينة متاحة.">Search your library, YouTube, iTunes and Deezer. Choose a local track, watch in the YouTube player or hear an available preview.</p></article>
+<article><svg><use href="#sliders"/></svg><h3 data-ar="استوديو الصوت">Audio studio</h3><p data-ar="تحكّم بالترددات والسرعة، واقصص مقطعاً أو أضف مؤثراً إلى ملف محلي واحفظ نسخة جديدة.">Adjust the EQ and speed, trim a clip or add reverb to a local track. Export a copy and keep the original.</p></article>
+</div></section>
+<section class="shell questions" id="faq">
+<div><div class="eyebrow"><svg><use href="#wave"/></svg><span data-ar="المساعدة">SUPPORT</span></div><h2 data-ar="أسئلة شائعة">Common questions</h2>
+<a class="contact" href="https://github.com/Riox-CFBK/riox-cfbk.github.io/issues" data-ar="الدعم على GitHub ↗">Get help on GitHub ↗</a>
+<p class="small" data-ar="طلبات الدعم علنية. لا تشارك معلومات حسابك.">Support posts are public. Keep account details private.</p></div>
+<div>
+<details open><summary data-ar="كيف أثبّت البرنامج وأحدّثه؟">How do I install and update the app?</summary><p data-ar="حمّل ملف PhantomTune-Setup.exe وافتحه على ويندوز 64 بت، ثم اختر Install. للتحديث من داخل التطبيق افتح Settings ثم Updates واختر Restart & install بعد اكتمال التنزيل.">Open PhantomTune-Setup.exe on Windows x64 and select Install. For an existing installation, open Settings → Updates and choose Restart &amp; install when the download finishes.</p><a href="https://github.com/Riox-CFBK/PhantomTune-Releases/releases/latest" data-ar="معلومات الإصدار وبصمة الملف ↗">Release details and SHA-256 ↗</a></details>
+<details><summary data-ar="هل أحتاج إلى حساب؟">Do I need an account?</summary><p data-ar="التنزيل والاستماع المحلي متاحان بدون حساب. تسجيل الدخول اختياري لمزامنة المفضّلة وسجل الاستماع والقوائم المحفوظة.">Download and play local music as a guest. A PhantomTune account is optional for syncing likes, listening history and saved playlists.</p></details>
+<details><summary data-ar="كيف يعمل الربط مع Google وYouTube؟">How do Google and YouTube connections work?</summary><p data-ar="يستخدم تسجيل Google اسمك وصورتك وبريدك الإلكتروني المؤكد. ربط مكتبة YouTube اختياري، ويمنح صلاحية القراءة فقط لعرض القناة وقوائم التشغيل والإعجابات وتفاصيل المقاطع. لا يستطيع التطبيق تعديل قوائمك. التحقق لدى Google لم يكتمل بعد وقد يواجه بعض المستخدمين قيوداً أو تحذيراً.">Google sign-in uses your name, profile picture and verified email. Optional read-only YouTube access lets you see channel details, playlists, liked videos and track information. PhantomTune cannot edit your YouTube playlists. Google verification is pending and access may be limited.</p><p data-ar="اختر Connect Google من الحساب. يمكنك فصل الربط من صفحة قوائم YouTube.">Choose Connect Google in Account. Disconnect from the YouTube playlists page at any time.</p><a href="/privacy/" data-ar="سياسة الخصوصية">Read the privacy policy</a></details>
+</div></section>
+</main>
+<footer class="shell"><a class="brand" href="/" dir="ltr"><img src="/assets/mark.svg" width="28" height="28" alt="">PhantomTune</a><a href="/privacy/" data-ar="الخصوصية">Privacy policy</a><a href="/terms/" data-ar="شروط الاستخدام">Terms of use</a><a href="https://github.com/Riox-CFBK/PhantomTune-Releases/releases" data-ar="الإصدارات">Releases ↗</a></footer>
+</body></html>
